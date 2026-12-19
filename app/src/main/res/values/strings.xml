@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">وِجْهَة</string>
+    <string name="brand_full_name">وِجْهَة | WIJHAH</string>
+    <string name="brand_slogan">إيمانٌ يرافقك، وخيرٌ يوجّهك.</string>
+    <string name="ai_firebase_notice">ميزات الذكاء الاصطناعي في هذه النسخة تعرض نتائج تجريبية مؤقتة لأن إعداد Firebase غير مفعّل بعد.</string>
+    <string name="free_app_badge">مجاني بالكامل • دون إعلانات أو اشتراكات</string>
+</resources>
